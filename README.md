@@ -1,0 +1,1 @@
+# Imatge_STM-_-sessi-_12-05-2026-
